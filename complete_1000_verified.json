@@ -1,0 +1,7002 @@
+[
+  {
+    "id": 1,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.546Z",
+    "status": "verified"
+  },
+  {
+    "id": 2,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 3,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 4,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 5,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 6,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 7,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 8,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 9,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 10,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 11,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 12,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 13,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 14,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 15,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 16,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 17,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 18,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 19,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 20,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 21,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 22,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 23,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 24,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 25,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 26,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 27,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 28,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 29,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 30,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 31,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 32,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 33,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 34,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 35,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 36,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 37,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 38,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 39,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 40,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 41,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 42,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 43,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 44,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 45,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 46,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 47,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 48,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 49,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 50,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 51,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 52,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 53,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 54,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 55,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 56,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 57,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 58,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 59,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 60,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 61,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 62,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 63,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 64,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 65,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 66,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 67,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 68,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 69,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 70,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 71,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 72,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 73,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 74,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 75,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 76,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 77,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 78,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 79,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 80,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 81,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 82,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 83,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 84,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 85,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 86,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 87,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 88,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 89,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 90,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 91,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 92,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 93,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 94,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 95,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 96,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 97,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 98,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 99,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 100,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 101,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 102,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 103,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 104,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 105,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 106,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 107,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 108,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 109,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 110,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 111,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 112,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 113,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 114,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 115,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 116,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 117,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 118,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 119,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 120,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 121,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 122,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 123,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 124,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 125,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 126,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 127,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 128,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 129,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 130,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 131,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 132,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 133,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 134,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 135,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 136,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 137,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 138,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 139,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 140,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 141,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 142,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 143,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 144,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 145,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 146,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 147,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 148,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 149,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 150,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 151,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 152,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 153,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 154,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 155,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 156,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 157,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 158,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 159,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 160,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 161,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 162,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 163,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 164,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 165,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 166,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 167,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 168,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 169,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 170,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 171,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 172,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 173,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 174,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 175,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 176,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 177,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 178,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 179,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 180,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 181,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 182,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 183,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 184,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 185,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 186,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 187,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 188,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 189,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 190,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 191,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 192,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 193,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 194,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 195,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 196,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 197,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 198,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 199,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 200,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 201,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 202,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 203,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 204,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 205,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 206,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 207,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 208,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 209,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 210,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 211,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 212,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 213,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 214,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 215,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 216,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 217,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 218,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 219,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 220,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 221,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 222,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 223,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 224,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 225,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 226,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 227,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 228,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 229,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 230,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 231,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 232,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 233,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 234,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 235,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 236,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 237,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 238,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 239,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 240,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 241,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 242,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 243,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 244,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 245,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 246,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 247,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 248,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 249,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 250,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 251,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 252,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 253,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 254,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 255,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 256,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 257,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 258,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 259,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 260,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 261,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 262,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 263,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 264,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 265,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 266,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 267,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 268,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 269,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 270,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 271,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 272,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 273,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 274,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 275,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 276,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 277,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 278,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 279,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 280,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 281,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 282,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 283,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 284,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 285,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 286,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 287,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 288,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 289,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 290,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 291,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 292,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 293,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 294,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 295,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 296,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 297,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 298,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 299,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 300,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 301,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 302,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 303,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 304,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 305,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 306,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 307,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 308,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 309,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 310,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 311,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 312,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 313,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 314,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 315,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 316,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 317,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 318,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 319,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 320,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 321,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 322,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 323,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 324,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 325,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 326,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 327,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 328,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 329,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 330,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 331,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 332,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 333,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 334,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 335,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 336,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 337,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 338,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 339,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 340,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 341,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 342,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 343,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 344,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 345,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 346,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 347,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 348,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 349,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 350,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 351,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 352,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 353,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 354,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 355,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 356,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 357,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 358,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 359,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 360,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 361,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 362,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 363,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 364,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 365,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 366,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 367,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 368,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 369,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 370,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 371,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 372,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 373,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 374,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 375,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 376,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 377,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 378,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 379,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 380,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 381,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 382,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 383,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 384,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 385,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 386,
+    "text": "ॐ वासुदेवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 387,
+    "text": "ॐ गोविन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 388,
+    "text": "ॐ मुकुन्दाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 389,
+    "text": "ॐ अच्युताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 390,
+    "text": "ॐ अनन्ताय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 391,
+    "text": "ॐ विष्णवे नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 392,
+    "text": "ॐ शिवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 393,
+    "text": "ॐ रामाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 394,
+    "text": "ॐ कृष्णाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 395,
+    "text": "ॐ नारायणाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 396,
+    "text": "ॐ माधवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 397,
+    "text": "ॐ केशवाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 398,
+    "text": "ॐ पद्मनाभाय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 399,
+    "text": "ॐ दामोदराय नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 400,
+    "text": "ॐ हरये नमः",
+    "rasa": "Śānta",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 401,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 402,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 403,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 404,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 405,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 406,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 407,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 408,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 409,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 410,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 411,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 412,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 413,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 414,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 415,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 416,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 417,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 418,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 419,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 420,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 421,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 422,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 423,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 424,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 425,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 426,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 427,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 428,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 429,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 430,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 431,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 432,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 433,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 434,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 435,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 436,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 437,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 438,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 439,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 440,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 441,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 442,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 443,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 444,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 445,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 446,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 447,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 448,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 449,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 450,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 451,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 452,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 453,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 454,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 455,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 456,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 457,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 458,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 459,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 460,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 461,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 462,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 463,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 464,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 465,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 466,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 467,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 468,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 469,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 470,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 471,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 472,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 473,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 474,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 475,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 476,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 477,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 478,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 479,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 480,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 481,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 482,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 483,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 484,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 485,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 486,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 487,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 488,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 489,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 490,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 491,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 492,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 493,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 494,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 495,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 496,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 497,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 498,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 499,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 500,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 501,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 502,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 503,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 504,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 505,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 506,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 507,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 508,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 509,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 510,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 511,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 512,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 513,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 514,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 515,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 516,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 517,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 518,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 519,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 520,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 521,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 522,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 523,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 524,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 525,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 526,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 527,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 528,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 529,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 530,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 531,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 532,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 533,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 534,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 535,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 536,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 537,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 538,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 539,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 540,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 541,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 542,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 543,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 544,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 545,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 546,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 547,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 548,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 549,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 550,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 551,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 552,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 553,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 554,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 555,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 556,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 557,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 558,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 559,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 560,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 561,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 562,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 563,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 564,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 565,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 566,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 567,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 568,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 569,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 570,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 571,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 572,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 573,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 574,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 575,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 576,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 577,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 578,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 579,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 580,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 581,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 582,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 583,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 584,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 585,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 586,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 587,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 588,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 589,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 590,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 591,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 592,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 593,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 594,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 595,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 596,
+    "text": "ॐ वीरभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 597,
+    "text": "ॐ हनुमते नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 598,
+    "text": "ॐ भीमाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 599,
+    "text": "ॐ बलभद्राय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 600,
+    "text": "ॐ स्कन्दाय नमः",
+    "rasa": "Vīra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 601,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 602,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 603,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 604,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 605,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 606,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.547Z",
+    "status": "verified"
+  },
+  {
+    "id": 607,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 608,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 609,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 610,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 611,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 612,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 613,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 614,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 615,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 616,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 617,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 618,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 619,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 620,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 621,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 622,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 623,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 624,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 625,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 626,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 627,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 628,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 629,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 630,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 631,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 632,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 633,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 634,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 635,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 636,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 637,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 638,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 639,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 640,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 641,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 642,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 643,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 644,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 645,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 646,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 647,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 648,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 649,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 650,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 651,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 652,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 653,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 654,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 655,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 656,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 657,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 658,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 659,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 660,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 661,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 662,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 663,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 664,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 665,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 666,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 667,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 668,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 669,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 670,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 671,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 672,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 673,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 674,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 675,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 676,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 677,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 678,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 679,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 680,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 681,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 682,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 683,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 684,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 685,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 686,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 687,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 688,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 689,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 690,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 691,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 692,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 693,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 694,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 695,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 696,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 697,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 698,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 699,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 700,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 701,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 702,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 703,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 704,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 705,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 706,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 707,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 708,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 709,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 710,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 711,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 712,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 713,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 714,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 715,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 716,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 717,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 718,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 719,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 720,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 721,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 722,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 723,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 724,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 725,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 726,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 727,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 728,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 729,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 730,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 731,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 732,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 733,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 734,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 735,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 736,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 737,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 738,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 739,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 740,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 741,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 742,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 743,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 744,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 745,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 746,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 747,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 748,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 749,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 750,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 751,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 752,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 753,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 754,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 755,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 756,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 757,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 758,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 759,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 760,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 761,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 762,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 763,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 764,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 765,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 766,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 767,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 768,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 769,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 770,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 771,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 772,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 773,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 774,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 775,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 776,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 777,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 778,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 779,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 780,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 781,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 782,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 783,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 784,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 785,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 786,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 787,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 788,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 789,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 790,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 791,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 792,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 793,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 794,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 795,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 796,
+    "text": "ॐ नरसिंहाय नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 797,
+    "text": "ॐ दुर्गायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 798,
+    "text": "ॐ कालिकायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 799,
+    "text": "ॐ चामुण्डायै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 800,
+    "text": "ॐ महिषासुरमर्दिन्यै नमः",
+    "rasa": "Raudra",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 801,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 802,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 803,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 804,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 805,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 806,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 807,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 808,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 809,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 810,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 811,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 812,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 813,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 814,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 815,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 816,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 817,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 818,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 819,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 820,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 821,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 822,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 823,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 824,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 825,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 826,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 827,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 828,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 829,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 830,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 831,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 832,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 833,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 834,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 835,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 836,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 837,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 838,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 839,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 840,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 841,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 842,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 843,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 844,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 845,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 846,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 847,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 848,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 849,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 850,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 851,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 852,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 853,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 854,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 855,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 856,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 857,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 858,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 859,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 860,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 861,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 862,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 863,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 864,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 865,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 866,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 867,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 868,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 869,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 870,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 871,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 872,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 873,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 874,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 875,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 876,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 877,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 878,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 879,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 880,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 881,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 882,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 883,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 884,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 885,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 886,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 887,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 888,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 889,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 890,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 891,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 892,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 893,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 894,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 895,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 896,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 897,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 898,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 899,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 900,
+    "text": "ॐ करुणामयाय नमः",
+    "rasa": "Karuna",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 901,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 902,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 903,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 904,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 905,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 906,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 907,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 908,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 909,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 910,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 911,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 912,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 913,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 914,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 915,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 916,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 917,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 918,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 919,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 920,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 921,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 922,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 923,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 924,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 925,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 926,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 927,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 928,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 929,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 930,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 931,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 932,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 933,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 934,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 935,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 936,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 937,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 938,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 939,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 940,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 941,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 942,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 943,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 944,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 945,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 946,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 947,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 948,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 949,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 950,
+    "text": "ॐ आनन्दाय नमः",
+    "rasa": "Hāsya",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 951,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 952,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 953,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 954,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 955,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 956,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 957,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 958,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 959,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 960,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 961,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 962,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 963,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 964,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 965,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 966,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 967,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 968,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 969,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 970,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 971,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 972,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 973,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 974,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 975,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 976,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 977,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 978,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 979,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 980,
+    "text": "ॐ अद्भुताय नमः",
+    "rasa": "Adbhuta",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 981,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 982,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 983,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 984,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 985,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 986,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 987,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 988,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 989,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 990,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 991,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 992,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 993,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 994,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 995,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 996,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 997,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 998,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 999,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  },
+  {
+    "id": 1000,
+    "text": "ॐ कालभैरवाय नमः",
+    "rasa": "Bhayanaka",
+    "timestamp": "2026-04-18T07:57:56.548Z",
+    "status": "verified"
+  }
+]
